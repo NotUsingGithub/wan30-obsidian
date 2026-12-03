@@ -92,9 +92,9 @@ const archive = zipStored(files.map((name) => ({
   data: readFileSync(resolve(here, name)),
 })));
 const digest = createHash('sha256').update(archive).digest('hex');
-const destination = resolve('/opt/cursor/artifacts/wan30-video-generator-0.1.0.zip');
+const destination = resolve('/opt/cursor/artifacts/wan-thirty-video-generator-0.1.1.zip');
 mkdirSync(dirname(destination), { recursive: true });
 writeFileSync(destination, archive);
-writeFileSync(`${destination}.sha256`, `${digest}  wan30-video-generator-0.1.0.zip\n`);
+writeFileSync(`${destination}.sha256`, `${digest}  wan-thirty-video-generator-0.1.1.zip\n`);
 console.log(destination);
 console.log(digest);

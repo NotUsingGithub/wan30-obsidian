@@ -1,4 +1,4 @@
-# Wan30 Video (`wan30-video-generator`)
+# Wan30 Video (`wan-thirty-video-generator`)
 
 Obsidian plugin for a [wan30.video](https://wan30.video/) account. It speaks the same Streamable HTTP MCP endpoint as the Wan30 command line client: `POST {origin}/api/mcp/`.
 
@@ -34,9 +34,9 @@ Network calls use Obsidian `requestUrl` and go only to `{origin}/api/mcp/` or `{
 
 This ZIP is a manual install, not a community listing. Unzip it so these files sit together:
 
-`<vault>/.obsidian/plugins/wan30-video-generator/manifest.json`
-`<vault>/.obsidian/plugins/wan30-video-generator/main.js`
-`<vault>/.obsidian/plugins/wan30-video-generator/styles.css`
+`<vault>/.obsidian/plugins/wan-thirty-video-generator/manifest.json`
+`<vault>/.obsidian/plugins/wan-thirty-video-generator/main.js`
+`<vault>/.obsidian/plugins/wan-thirty-video-generator/styles.css`
 
 Reload Obsidian and enable **Wan30 Video**. Build the ZIP from this repository root with:
 
@@ -45,19 +45,19 @@ node test/run.mjs
 node package.mjs
 ```
 
-`package.mjs` writes `/opt/cursor/artifacts/wan30-video-generator-0.1.0.zip` and a sibling `.sha256` file. The archive contains only `manifest.json`, `main.js`, and `styles.css`. `package.json` sets `"type": "commonjs"` so the tests can load `main.js`. It is not a release asset.
+`package.mjs` writes `/opt/cursor/artifacts/wan-thirty-video-generator-0.1.1.zip` and a sibling `.sha256` file. The archive contains only `manifest.json`, `main.js`, and `styles.css`. `package.json` sets `"type": "commonjs"` so the tests can load `main.js`. It is not a release asset.
 
 ## Community directory
 
 This repository root is the plugin source. It is not an Obsidian community listing. Official submission reads `README.md`, `LICENSE`, and `manifest.json` from this root, then downloads release assets. This import does not open that listing.
 
 1. The default branch of https://github.com/NotUsingGithub/wan30-obsidian contains `README.md`, `LICENSE`, and `manifest.json`.
-2. The GitHub release tag is exactly `0.1.0`, with no `v` prefix, because it must match `manifest.json` `version`.
+2. The GitHub release tag is exactly `0.1.1`, with no `v` prefix, because it must match `manifest.json` `version`.
 3. That release attaches `main.js`, `manifest.json`, and `styles.css`. Obsidian downloads those three files. It uses the repository `manifest.json` to find the version.
-4. `versions.json` is at this repository root and maps `0.1.0` to Obsidian `1.4.0`. Obsidian consults it only when the installed app is older than `minAppVersion`. It is not a substitute for the release.
-5. The community directory pull request to `obsidianmd/obsidian-releases` is not opened here. Submit later at [community.obsidian.md](https://community.obsidian.md) with the Obsidian account that owns the plugin, after linking GitHub. The directory checks the `id` `wan30-video-generator` for uniqueness. The id cannot contain `obsidian` and cannot end with `plugin`. The display name cannot contain `Plugin` or `Obsidian`.
+4. `versions.json` is at this repository root and maps `0.1.0` and `0.1.1` to Obsidian `1.4.0`. Obsidian consults it only when the installed app is older than `minAppVersion`. It is not a substitute for the release.
+5. The community directory pull request to `obsidianmd/obsidian-releases` is not opened here. Submit later at [community.obsidian.md](https://community.obsidian.md) with the Obsidian account that owns the plugin, after linking GitHub. The directory checks the `id` `wan-thirty-video-generator` for uniqueness. The id cannot contain `obsidian` and cannot end with `plugin`. The display name cannot contain `Plugin` or `Obsidian`.
 
-Until that directory request is accepted, `wan30-video-generator` will not appear in Obsidian's community browser.
+Until that directory request is accepted, `wan-thirty-video-generator` will not appear in Obsidian's community browser.
 
 ## Links
 

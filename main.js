@@ -19,7 +19,7 @@ const SUPPORTED_VERSIONS = Object.freeze([
   '2024-11-05',
   '2024-10-07',
 ]);
-const CLIENT_INFO = Object.freeze({ name: 'wan30-obsidian', version: '0.1.0' });
+const CLIENT_INFO = Object.freeze({ name: 'wan30-obsidian', version: '0.1.1' });
 const MODEL_IDS = Object.freeze([
   'wan30-text-to-video',
   'wan30-image-to-video',
